@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>3BHK Apartment — Blender 3D Model & Walkthrough</title>
+<meta name="description" content="A 3BHK apartment modelled in Blender, with a rendered walkthrough, room clips and stills.">
+<style>
+:root{--bg:#12080b;--card:#1a0b0f;--red:#e11d2e;--red-l:#ff6b74;--line:#c4121f;--text:#f6eceb;--mut:#b9a3a5}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:"Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif;color:var(--text);line-height:1.6;padding:24px;
+ background:radial-gradient(1100px 560px at 85% -10%,#3a0d14,transparent 60%),radial-gradient(800px 480px at -10% 45%,#2a0a10,transparent 60%),var(--bg)}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1100px;margin:0 auto;display:grid;gap:22px}
+.card{background:linear-gradient(160deg,#240d12,var(--card) 55%,#140609);border:2px solid var(--line);border-radius:22px;padding:30px;box-shadow:0 18px 50px -20px #e11d2e55}
+.tag{display:inline-block;font-size:12px;padding:4px 12px;border:1px solid #5b1a22;border-radius:99px;background:#2a1015;color:var(--mut)}
+h1{font-size:clamp(32px,5vw,52px);line-height:1.1;margin:14px 0 10px}
+h1 span,h2 span{color:var(--red-l)}
+h2{font-size:clamp(22px,3vw,30px);margin:12px 0 14px}
+.lead{color:#e5d3d2;max-width:720px}
+.facts{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.facts span{border:1px solid #4a1820;border-radius:12px;padding:8px 14px;background:#1f0d11;font-size:14px}
+.btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}
+.btn{display:inline-block;padding:12px 26px;border-radius:99px;font-weight:600;border:2px solid var(--red);color:#fff;transition:.25s}
+.btn.fill{background:linear-gradient(180deg,#f0222f,#a5101c)}
+.btn.line{border-color:#a5101c}
+.btn:hover{transform:translateY(-2px);box-shadow:0 10px 28px -6px #e11d2e}
+video{width:100%;border-radius:14px;background:#000;display:block;border:1px solid #4a1820}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:18px}
+figure{border:1px solid #4a1820;border-radius:16px;overflow:hidden;background:#1f0d11}
+figure img{width:100%;display:block;aspect-ratio:16/9;object-fit:cover}
+figcaption{padding:10px 14px;font-size:14px;color:var(--mut)}
+figure video{border:0;border-radius:0}
+.note{color:var(--mut);font-size:14px;margin-top:12px}
+footer{text-align:center;color:var(--mut);font-size:13px}
+@media(max-width:700px){body{padding:12px}.card{padding:20px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <section class="card">
+    <span class="tag">Blender · 3D Modelling</span>
+    <h1>3BHK <span>Apartment</span> Walkthrough</h1>
+    <p class="lead">A 6th-floor 3BHK flat modelled and lit in Blender, with rendered walkthrough clips of each room.</p>
+    <div class="facts"><span>Blender 4.5</span><span>Cycles render</span><span>Living &amp; Dining · Kitchen · 3 Bedrooms · Utility · 2 WCs · Store · Terrace</span></div>
+    <div class="btns">
+      <a class="btn fill" href="https://github.com/gayatrikhairnar18/house-3bhk-apartment/tree/main/model">Blender file (3 parts)</a>
+      <a class="btn line" href="https://github.com/gayatrikhairnar18/house-3bhk-apartment">View on GitHub</a>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2>Full <span>Walkthrough</span></h2>
+    <video src="media/tour.mp4" controls preload="metadata" playsinline></video>
+    <p class="note">Living &amp; Dining, Kitchen and Bedroom 02, joined into one tour.</p>
+  </section>
+
+  <section class="card">
+    <h2>Room <span>Clips</span></h2>
+    <div class="grid">
+      <figure><video src="media/lobby.mp4" controls preload="metadata" playsinline></video><figcaption>Lobby</figcaption></figure>
+      <figure><video src="media/living.mp4" controls preload="metadata" playsinline></video><figcaption>Living &amp; Dining</figcaption></figure>
+      <figure><video src="media/kitchen.mp4" controls preload="metadata" playsinline></video><figcaption>Kitchen</figcaption></figure>
+      <figure><video src="media/bedroom.mp4" controls preload="metadata" playsinline></video><figcaption>Bedroom 02</figcaption></figure>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2>Room <span>Stills</span></h2>
+    <div class="grid">
+      <figure><img loading="lazy" src="media/stills/living-dining.png" alt="Living and dining room"><figcaption>Living &amp; Dining</figcaption></figure>
+      <figure><img loading="lazy" src="media/stills/bedroom-02.png" alt="Bedroom 02"><figcaption>Bedroom 02</figcaption></figure>
+      <figure><img loading="lazy" src="media/stills/bedroom01.png" alt="Bedroom 01"><figcaption>Bedroom 01</figcaption></figure>
+      <figure><img loading="lazy" src="media/stills/bedroom03.png" alt="Bedroom 03"><figcaption>Bedroom 03</figcaption></figure>
+      <figure><img loading="lazy" src="media/stills/utility.png" alt="Utility"><figcaption>Utility</figcaption></figure>
+      <figure><img loading="lazy" src="media/stills/attachedwc.png" alt="Attached WC"><figcaption>Attached WC</figcaption></figure>
+      <figure><img loading="lazy" src="media/stills/commonwc.png" alt="Common WC"><figcaption>Common WC</figcaption></figure>
+      <figure><img loading="lazy" src="media/stills/store.png" alt="Store"><figcaption>Store</figcaption></figure>
+      <figure><img loading="lazy" src="media/stills/terrace.png" alt="Terrace"><figcaption>Terrace</figcaption></figure>
+    </div>
+    <p class="note">Some stills are quick preview renders at low sample counts.</p>
+  </section>
+
+  <footer>By Gayatri Khairnar · <a href="https://gayatrikhairnar18.github.io/" style="text-decoration:underline">Portfolio</a></footer>
+</div>
+</body>
+</html>
