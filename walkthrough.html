@@ -121,6 +121,17 @@ const cv=document.getElementById('c');
 let renderer;
 try{ renderer=new THREE.WebGLRenderer({canvas:cv,antialias:true}); }catch(e){ document.getElementById('err').style.display='flex'; return; }
 renderer.setPixelRatio(Math.min(devicePixelRatio||1,2));
+renderer.debug.checkShaderErrors=true;
+(function(){
+  const box=document.getElementById('err');
+  function show(m){box.style.display='flex';box.style.background='rgba(13,16,22,.92)';box.firstElementChild.innerHTML='<h2>The 3D view could not start</h2><p style="max-width:520px">'+m+'</p><p style="max-width:520px;opacity:.8">Try: Chrome Settings → System → turn on <b>Use graphics acceleration when available</b>, then restart Chrome. Or open this page in Microsoft Edge.</p>';}
+  window.__showErr=show;
+  cv.addEventListener('webglcontextlost',e=>{e.preventDefault();show('The graphics context was lost.');});
+  const oe=console.error; console.error=function(){try{const t=[].join.call(arguments,' ');if(/shader|program|WebGL|GLSL/i.test(t))show(t.slice(0,300));}catch(_){}oe.apply(console,arguments);};
+  addEventListener('error',e=>show((e.message||'Unknown error')));
+  const gl=renderer.getContext();
+  if(!gl||gl.isContextLost()) show('WebGL is not available in this browser.');
+})();
 const scene=new THREE.Scene();
 const camera=new THREE.PerspectiveCamera(72,1,0.05,120);
 camera.rotation.order='YXZ';
