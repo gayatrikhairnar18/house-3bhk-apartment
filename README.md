@@ -11,6 +11,7 @@ A 6th-floor 3BHK flat modelled and lit in Blender 4.5 (Cycles), with rendered wa
 - `media/tour.mp4` — walkthrough of Living & Dining, Kitchen and Bedroom 02
 - `media/*.mp4` — individual room clips
 - `media/stills/` — still renders of the rooms
+- `walkthrough.html` — interactive 3D walkthrough (first-person and dollhouse views, restyle rooms)
 - `index.html` — the showcase page
 
 Some renders are quick previews at low sample counts.

@@ -31,6 +31,7 @@ figure{border:1px solid #4a1820;border-radius:16px;overflow:hidden;background:#1
 figure img{width:100%;display:block;aspect-ratio:16/9;object-fit:cover}
 figcaption{padding:10px 14px;font-size:14px;color:var(--mut)}
 figure video{border:0;border-radius:0}
+iframe.tour{width:100%;height:min(72vh,640px);border:0;border-radius:14px;background:#0d1016;display:block}
 .note{color:var(--mut);font-size:14px;margin-top:12px}
 footer{text-align:center;color:var(--mut);font-size:13px}
 @media(max-width:700px){body{padding:12px}.card{padding:20px}}
@@ -42,11 +43,18 @@ footer{text-align:center;color:var(--mut);font-size:13px}
     <span class="tag">Blender · 3D Modelling</span>
     <h1>3BHK <span>Apartment</span> Walkthrough</h1>
     <p class="lead">A 6th-floor 3BHK flat modelled and lit in Blender, with rendered walkthrough clips of each room.</p>
-    <div class="facts"><span>Blender 4.5</span><span>Cycles render</span><span>Living &amp; Dining · Kitchen · 3 Bedrooms · Utility · 2 WCs · Store · Terrace</span></div>
+    <div class="facts"><span>Blender 4.5</span><span>Cycles render</span><span>Interactive 3D (Three.js)</span><span>Living &amp; Dining · Kitchen · 3 Bedrooms · Utility · 2 WCs · Store · Terrace</span></div>
     <div class="btns">
       <a class="btn fill" href="https://github.com/gayatrikhairnar18/house-3bhk-apartment/tree/main/model">Blender file (3 parts)</a>
       <a class="btn line" href="https://github.com/gayatrikhairnar18/house-3bhk-apartment">View on GitHub</a>
     </div>
+  </section>
+
+  <section class="card">
+    <h2>Interactive <span>3D Walkthrough</span></h2>
+    <p class="note" style="margin:0 0 14px">Walk through every room in first person or switch to the dollhouse view. Restyle walls, floors, fabrics and lighting, and switch between day, evening and night.</p>
+    <iframe class="tour" src="walkthrough.html" title="Interactive 3D apartment walkthrough" loading="lazy" allowfullscreen></iframe>
+    <div class="btns"><a class="btn fill" href="walkthrough.html">Open full screen</a></div>
   </section>
 
   <section class="card">
